@@ -50,7 +50,7 @@ public class CardView extends StackPane {
             setScaleY(1.0);
             setTranslateY(0);
         });
-
+        //Mouse click: Toggle selection state, with red border
         setOnMouseClicked(e -> {
             selected = !selected;
             setStyle(selected
@@ -59,7 +59,7 @@ public class CardView extends StackPane {
         });
     }
 
-
+    //set card information
     public void setCardInfo(String name, String desc) {
         Tooltip tip = new Tooltip(name + "\n" + desc);
         tip.setShowDelay(Duration.millis(100));
